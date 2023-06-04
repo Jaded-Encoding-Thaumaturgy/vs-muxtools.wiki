@@ -1,0 +1,3 @@
+- #### [Home](/Irrational-Encoding-Wizardry/vs-muxtools/wiki)
+- #### [Getting Started](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Getting-Started)
+  - [Encode](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Encode)
