@@ -49,4 +49,8 @@ chapters.set_names(["Prologue", "Opening", "Part A", "Part B", "Ending"])
 
 # You can also manually define chapters like this: (obviously frame numbers)
 chapters = Chapters([(0, "Prologue"), (2110, "Opening"), (4268, "Episode"), (32981, "Ending")])
+
+# You can easily save the chapters to a ogm file with this
+# If you don't pass your own output path it will default to "current workdir/chapters.txt"
+chapters.to_file()
 ```
