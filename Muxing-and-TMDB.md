@@ -12,7 +12,7 @@ Here I should maybe also mention the available "tokens" you can use for the file
     Used to generate a crc32 for the resulting mux.<br>
     You should probably not use this for the mkv title as setting mkv metadata will change the crc.
 - `$title$`<br>
-    Token for the episode title. This will only work if you use the [TMDB](#tmdb) integration
+    Token for the episode title. This will only work if you use the [TMDB](#tmdb) integration.
 
 ### Basic Usage
 
