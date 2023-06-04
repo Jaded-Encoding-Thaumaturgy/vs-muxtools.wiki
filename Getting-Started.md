@@ -1,5 +1,3 @@
-# Getting Started
-
 Some necessities used/needed for essentially every script<br><br>
 
 ## Setup
