@@ -24,6 +24,9 @@ subtitle = SubFile([R"dialogue.ass", R"signs.ass"])
 
 # ... or with a GlobSearch
 subtitle = SubFile(GlobSearch("*_en.ass", allow_multiple=True, dir="./subs/english"))
+
+# Finally you can collect fonts
+fonts = subtitle.collect_fonts()
 ```
 
 All of those `subtitle` variables are a `SubFile` object.<br>
