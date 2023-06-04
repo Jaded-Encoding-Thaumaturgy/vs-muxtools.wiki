@@ -2,4 +2,5 @@
 - ## [Getting Started](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Getting-Started)
   - ### [Encode](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Encode)
   - ### [Audio](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Audio)
-  - ### [Subtitles and Chapters](https://github.com/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Subtitles-and-Chapters)
+  - ### [Subtitles & Chapters](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Subtitles-and-Chapters)
+  - ### [Muxing & TMDB](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Muxing-and-TMDB)
