@@ -11,7 +11,10 @@ setup = Setup("01") # This is just the episode number
 ```
 
 This is used for most if not all workflows in this package and should be set at the start of every script.<br>
-Initially it will prompt you to fill out the generated `config.ini` file.
+Initially it will prompt you to fill out the generated `config.ini` file.<br>
+
+This will create a work directory under `./_workdir/<episode you passed>`. Every function uses this as its default output.<br>
+If you do decide to not use a Setup it will dump everything in your current directory.
 
 ## SRC_FILE
 
