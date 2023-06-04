@@ -12,7 +12,7 @@ Basically *the* lossless codec to use. Supports just about everything and has wa
 
 ## LosslessX264
 Another option for lossless encodes.<br>
-Very useful if you want something done *fast*.
+Way worse compression than FFV1 but also way faster. Limited to 10 bit video.
 
 # Basic Usage
 ```py
