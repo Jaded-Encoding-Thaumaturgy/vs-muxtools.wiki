@@ -14,7 +14,7 @@ Basically *the* lossless codec to use. Supports just about everything and has wa
 Another option for lossless encodes.<br>
 Very useful if you want something done *fast*.
 
-# Basic Usage:
+# Basic Usage
 ```py
 from vsmuxtools import src_file, x265, x264, FFV1, LosslessX264, LosslessPreset, settings_builder_x265, settings_builder_x264
 from vstools import vs, core, finalize_clip
