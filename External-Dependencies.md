@@ -35,7 +35,7 @@ FFV1 is included with FFMPEG (see below)
   Used for FLAC encoding
 - [CUETools](http://cue.tools/wiki/CUETools_Download)**<br>
   Also used for FLAC encoding but with the FLACCL encoder instead.
-- [LossyWAV](https://hydrogenaud.io/index.php/topic,112649.0.html)<br>
+- [LossyWAV](https://hydrogenaud.io/index.php/topic,112649.0.html)***<br>
   A lossy preprocessor you can use for FLAC and Wavpack to achieve smaller sizes.<br>
   Doesn't really have any advantage over a good lossy codec besides being funny.
 - [Wavpack](https://www.wavpack.com)<br>
