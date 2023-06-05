@@ -1,4 +1,5 @@
 - ## [Home](/Irrational-Encoding-Wizardry/vs-muxtools/wiki)
+- ## [External Dependencies](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/External-Dependencies)
 - ## [Getting Started](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Getting-Started)
   - ### [Encode](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Encode)
   - ### [Audio](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Audio)
