@@ -51,9 +51,9 @@ FFV1 is included with FFMPEG (see below)
 # TLDR, I don't care
 You can also use the `muxtools` CLI functionality to automatically install everything not marked with `**` on windows.<br>It will only ask you for tools you don't already have in PATH.
 
-Simply call `muxtools <deps/dependencies>` and you will find yourself getting prompts for everything.
+Simply run `muxtools <deps/dependencies>` and you will find yourself getting prompts for everything.
 
 If you already have tools like SoX, Eac3to and qAAC installed, you might still want to have updated libraries for them.
 
-To get those you can call `muxtools <libs/libraries>`.<br>
+To get those you can run `muxtools <libs/libraries>`.<br>
 (No need to do so if you did `deps` before this because that will run both)
