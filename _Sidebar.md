@@ -5,3 +5,5 @@
   - ### [Audio](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Audio)
   - ### [Subtitles & Chapters](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Subtitles-and-Chapters)
   - ### [Muxing & TMDB](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Muxing-and-TMDB)
+
+- ## [Examples](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Example-Scripts)
