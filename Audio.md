@@ -16,7 +16,7 @@ There are plenty with varying degrees of usefulness.
 ### Lossy
 - Opus via [opusenc](https://opus-codec.org/downloads/)
 - AAC via [qaac](https://github.com/nu774/qaac)
-- AAC via FDK_AAC (in [non-free builds](https://scoop.sh/#/apps?q=ffmpeg-nonfree) of ffmpeg)
+- AAC via FDK_AAC (in [non-free builds](https://scoop.sh/#/apps?q=ffmpeg-nonfree) of ffmpeg but also works with the [binary](https://github.com/nu774/fdkaac))
 - [LossyWAV](https://hydrogenaud.io/index.php/topic,112649.0.html) (This one is a lossy preprocessor for other lossless codecs to save size)
 
 # Available Extractors/Trimmers
