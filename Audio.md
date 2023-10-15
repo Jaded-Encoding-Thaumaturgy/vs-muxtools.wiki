@@ -68,13 +68,13 @@ audio = do_audio(JPBD, track=0, extractor=FFMpeg.Extractor(preserve_delay=False)
 Of course you're not forced to use `do_audio`.
 
 ```py
-from vsmuxtools import FFMpeg, Sox, FLAC, DitherType, src_file
+from vsmuxtools import FFMpeg, Sox, FLAC, DitherType, src_file, Resample
 
 ITBD = src_file(R"00008.m2ts", trim=(24, -24))
 
 audio = FFMpeg.Extractor(track=1).extract_audio(ITBD.file)
 audio = Sox(trim=[(24, 500), (800, 1245)], fps=Fraction(24000, 1001)).trim_audio(audio)
-audio = FLAC(dither_type=DitherType.LOW_SHIBATA).encode_audio(audio)
+audio = FLAC(preprocess=Resample(dither=DitherType.LOW_SHIBATA)).encode_audio(audio)
 ```
 
 All of those `audio` variables are a `AudioFile` object.<br>
