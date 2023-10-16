@@ -13,10 +13,11 @@ from vsmuxtools import SubFile, GJM_GANDHI_PRESET, GlobSearch, dummy_video
 subtitle = SubFile(R"test.ass") \
     .resample("random video.mkv") \
     .restyle(GJM_GANDHI_PRESET) \
-    .syncpoint_merge("opsync", "opening.ass") \
+    .merge("opening.ass", "opsync") \
     .clean_styles()
 
 # Also possible to resample with a dummy video
+# Might be worth noting that not specifying a video at all will always create a 1920x1080 dummy video
 subtitle.resample(dummy_video(width=1920, height=1080))
 
 # You can do a basic merge of more 2+ files like this
