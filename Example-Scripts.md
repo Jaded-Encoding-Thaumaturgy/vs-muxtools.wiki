@@ -32,7 +32,7 @@ if not typesetting:
 
 songs = ["./songs/OP.ass", "./songs/ED.ass"]
 sub = SubFile([dialogue.paths, typesetting]) \
-    .syncpoint_merge("opsync", songs[0]).syncpoint_merge("edsync", songs[1])
+    .merge(songs[0], "opsync").merge(songs[1], "edsync")
 
 fonts = sub.collect_fonts()
 
