@@ -91,7 +91,8 @@ Currently implemented are:
 - Downmix / Pan<br>
   The ffmpeg [pan](http://ffmpeg.org/ffmpeg-all.html#pan-1) filter with a few [presets](/Irrational-Encoding-Wizardry/muxtools/blob/master/muxtools/audio/preprocess.py#L95) for better/more dynamic downmixing
 - Loudnorm<br>
-  A ffmpeg based normalization implementation according to EBU-R128 standards.
+  A ffmpeg based normalization implementation according to EBU-R128 standards.<br>
+  This also uses the two-pass methodology as described [here](https://web.archive.org/web/20230308152626/https://wiki.tnonline.net/w/Blog/Audio_normalization_with_FFmpeg) and used in the ffmpeg-normalize utility.
 
 #### Example usage
 ```py
