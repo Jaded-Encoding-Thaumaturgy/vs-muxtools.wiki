@@ -81,3 +81,33 @@ All of those `audio` variables are a `AudioFile` object.<br>
 To get the filepath you simply do `audio.file`.<br><br>
 
 Same deal as with the [encodes](/Irrational-Encoding-Wizardry/vs-muxtools/wiki/Encode) these also have a `to_track()` function to create a track with metadata. (Defaults to `lang='jp', default=True, forced=False`)
+
+### Preprocessing
+
+(Almost) every encoder also supports various preprocessing options.<br>
+Currently implemented are:
+- Resample<br>
+  To change sample rate or bitdepth
+- Downmix / Pan<br>
+  The ffmpeg [pan](http://ffmpeg.org/ffmpeg-all.html#pan-1) filter with a few [presets](/Irrational-Encoding-Wizardry/muxtools/blob/master/muxtools/audio/preprocess.py#L95) for better/more dynamic downmixing
+- Loudnorm<br>
+  A ffmpeg based normalization implementation according to EBU-R128 standards.
+
+#### Example usage
+```py
+# Lossless encoders use the Resample preprocessor by default (which defaults to 16bit and 48kHz)
+audio = do_audio(file, 1, encoder=FLAC())
+
+# Can be entirely disabled like this
+audio = do_audio(file, 1, encoder=FLAC(preprocess=None))
+
+# You can also chain them like this
+audio = do_audio(file, 1, encoder=FLAC(preprocess=[Pan(Pan.RFC_7845), Resample(DitherType.LIPSHITZ)]))
+
+# Or define your own with either ffmpeg args or an ffmpeg audio-filter
+audio = do_audio(file, 1, encoder=FLAC(preprocess=[
+    Resample(DitherType.LIPSHITZ),
+    # In this case, the filter creates a massive echo effect (the args are obviously nonsense)
+    CustomPreprocessor(filt="aecho=0.8:0.9:1000:0.3", args=["--example", "value"])
+]))
+```
